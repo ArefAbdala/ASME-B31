@@ -14,6 +14,15 @@ The guide is also published as a study website with reading maps that open each 
 | [Selection guide](docs/selection-guide.md) | A decision flow to the right PDF, and which PDF to open at each boundary |
 | [Companion standards](docs/companion-standards.md) | B31.8S and B31G, plus the withdrawn B31.2 and B31.11 |
 | [Sources](docs/sources.md) | Where each PDF comes from, and the newer editions |
+| [Practice in Manifold](docs/study/manifold.md) | Which Manifold missions practice B31.8 and B31.3 rules, and every number Manifold checks with its paragraph and edition |
+
+## Numbers Manifold checks
+
+[Manifold](https://arefabdala.github.io/gas-dynamics-game/) ([ArefAbdala/gas-dynamics-game](https://github.com/ArefAbdala/gas-dynamics-game)) is a gas system lab whose code missions check B31.8-2016 and B31.3-2020 rules. The numbers it checks live in one file here, [`docs/data/b31-rules.json`](docs/data/b31-rules.json). Manifold keeps an identical copy in `src/b31-data.js`, and its CI fails if the two differ, so change a number here first, then in the game.
+
+[`scripts/check_rules.py`](scripts/check_rules.py) fails if a number or paragraph in that file is missing from the table on [Practice in Manifold](docs/study/manifold.md). CI runs it before `mkdocs build --strict` on every pull request; run it locally with `python3 scripts/check_rules.py`.
+
+Rules for Claude sessions working on this repository are in [`CLAUDE.md`](CLAUDE.md).
 
 ## At a glance
 
