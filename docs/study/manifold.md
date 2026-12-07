@@ -40,7 +40,7 @@ At or below 72% of SMYS, the lesser of:
 
 ## Numbers Manifold checks
 
-These are the values in [`b31-rules.json`](../data/b31-rules.json), the one file Manifold's copy is checked against. A build check fails if a value there is missing from this table.
+These are the values in [`b31-rules.json`](../data/b31-rules.json), the one file Manifold's copy is checked against. A build check (`scripts/check_rules.py`) fails if a number there is missing from the Value column, or a paragraph from the Where column.
 
 | What | Value | Where (edition) |
 | --- | --- | --- |
@@ -49,11 +49,11 @@ These are the values in [`b31-rules.json`](../data/b31-rules.json), the one file
 | Design factor F, Location Class 2 | 0.60 | Table 841.1.6-1 (B31.8-2016) |
 | Design factor F, Location Class 3 | 0.50 | Table 841.1.6-1 (B31.8-2016) |
 | Design factor F, Location Class 4 | 0.40 | Table 841.1.6-1 (B31.8-2016) |
-| Temperature factor T at 250°F and below | 1.000 | Table 841.1.8-1 (B31.8-2016) |
-| Temperature factor T at 300°F | 0.967 | Table 841.1.8-1 (B31.8-2016) |
-| Temperature factor T at 350°F | 0.933 | Table 841.1.8-1 (B31.8-2016) |
-| Temperature factor T at 400°F | 0.900 | Table 841.1.8-1 (B31.8-2016) |
-| Temperature factor T at 450°F, the table's end | 0.867 | Table 841.1.8-1 (B31.8-2016) |
+| Temperature factor T, steel, 250°F and below | 1.000 at 250°F | Table 841.1.8-1 (B31.8-2016) |
+| Temperature factor T, steel | 0.967 at 300°F | Table 841.1.8-1 (B31.8-2016) |
+| Temperature factor T, steel | 0.933 at 350°F | Table 841.1.8-1 (B31.8-2016) |
+| Temperature factor T, steel | 0.900 at 400°F | Table 841.1.8-1 (B31.8-2016) |
+| Temperature factor T, steel, the table's last row | 0.867 at 450°F | Table 841.1.8-1 (B31.8-2016) |
 | Allowed buildup, line above 72% SMYS at MAOP | 1.04 × MAOP | para. 845.4.1 (B31.8-2016) |
 | Allowed buildup, line at or below 72% SMYS, the lesser of | 1.10 × MAOP | para. 845.4.1 (B31.8-2016) |
 | ↳ and the pressure that makes a hoop stress of | 75% of SMYS | para. 845.4.1 (B31.8-2016) |
