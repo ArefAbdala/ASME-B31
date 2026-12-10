@@ -39,3 +39,9 @@ Rules for Claude sessions working on this repository are in [`CLAUDE.md`](CLAUDE
 ## Caveats
 
 These are older editions, good for learning the Code and choosing a section. For design or compliance work, use the edition your jurisdiction or contract requires. This repository does not reproduce Code text, and it is not a substitute for the Code or for a qualified engineer.
+
+## License
+
+The guide's own writing, site configuration, scripts and data file are released under the [MIT License](LICENSE), copyright 2026 Aref Abdala.
+
+The license does not cover the ASME B31 Code. The PDFs in `docs/pdfs/` are unmodified copies posted by Public.Resource.Org, and ASME holds the copyright in the Code itself. The numbers in [`docs/data/b31-rules.json`](docs/data/b31-rules.json) are a few design factors and test ratios, each cited to its paragraph and edition so readers can check it in the Code; they are not a copy of Code text or tables.
